@@ -1,0 +1,10 @@
+com\mycompany\mysqlconnectivity\UpdateQuery.class
+SelectQuery.class
+com\mycompany\mysqlconnectivity\DeleteUsingScanner.class
+com\mycompany\mysqlconnectivity\MySqlConnectivity.class
+com\mycompany\mysqlconnectivity\UpdateUsingScanner.class
+com\mycompany\mysqlconnectivity\InsertwithPrepared.class
+com\mycompany\mysqlconnectivity\Resultsetselect.class
+com\mycompany\mysqlconnectivity\PreparedStatementInsert.class
+com\mycompany\mysqlconnectivity\DeletePrepared.class
+com\mycompany\mysqlconnectivity\InsertQuery.class

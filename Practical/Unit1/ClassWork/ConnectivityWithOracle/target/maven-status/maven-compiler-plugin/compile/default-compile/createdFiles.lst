@@ -1,0 +1,5 @@
+com\mycompany\connectivitywithoracle\ConnectivityWithOracle.class
+com\mycompany\connectivitywithoracle\UpdateStatic.class
+com\mycompany\connectivitywithoracle\InsertFromUser.class
+com\mycompany\connectivitywithoracle\InsertStatic.class
+com\mycompany\connectivitywithoracle\connection.class

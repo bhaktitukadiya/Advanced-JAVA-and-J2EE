@@ -1,0 +1,44 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package com.mycompany.mysqlconnectivity;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.Statement;
+/**
+ *
+ * @author Welcome
+ */
+public class UpdateQuery {
+    
+    public static void main(String[] args) {
+        try
+        {
+            Class.forName("com.mysql.cj.jdbc.Driver");
+            Connection cn=DriverManager.getConnection("jdbc:mysql://localhost:3306/iks","root","");
+            
+            Statement st=cn.createStatement();
+            
+            String sql="UPDATE iks_terms SET term_field='Ramayana' WHERE id=2" ;
+            
+            int no=st.executeUpdate(sql);
+            
+            if(no>0)
+            {
+                System.out.println("1 Row Updated.......");
+            }
+            else
+            {
+                System.out.println("Error....");
+            }
+            
+        }
+        catch(Exception e)
+        {
+            System.out.println("EXCEPTION : "+e.toString());
+        }
+    }
+    
+}
